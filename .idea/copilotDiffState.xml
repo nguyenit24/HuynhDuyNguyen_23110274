@@ -1,0 +1,27 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<project version="4">
+  <component name="CopilotDiffPersistence">
+    <option name="pendingDiffs">
+      <map>
+        <entry key="/Main (snapshot).java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="/Main (snapshot).java" />
+              <option name="originalContent" value="package com.kiemtra;&#10;&#10;//TIP To &lt;b&gt;Run&lt;/b&gt; code, press &lt;shortcut actionId=&quot;Run&quot;/&gt; or&#10;// click the &lt;icon src=&quot;AllIcons.Actions.Execute&quot;/&gt; icon in the gutter.&#10;public class Main {&#10;    public static void main(String[] args) {&#10;        //TIP Press &lt;shortcut actionId=&quot;ShowIntentionActions&quot;/&gt; with your caret at the highlighted text&#10;        // to see how IntelliJ IDEA suggests fixing it.&#10;        System.out.printf(&quot;Hello and welcome!&quot;);&#10;&#10;        for (int i = 1; i &lt;= 5; i++) {&#10;            //TIP Press &lt;shortcut actionId=&quot;Debug&quot;/&gt; to start debugging your code. We have set one &lt;icon src=&quot;AllIcons.Debugger.Db_set_breakpoint&quot;/&gt; breakpoint&#10;            // for you, but you can always add more by pressing &lt;shortcut actionId=&quot;ToggleLineBreakpoint&quot;/&gt;.&#10;            System.out.println(&quot;i = &quot; + i);&#10;        }&#10;    }&#10;}" />
+              <option name="updatedContent" value="package com.kiemtra;&#10;&#10;public class Main {&#10;    public static void main(String[] args) {&#10;        Inventory inventory = new Inventory();&#10;        inventory.addObserver(new LowStockNotifier());&#10;&#10;        inventory.addItem(new Product(1, &quot;Coca Cola&quot;, 15_000), 3);&#10;        inventory.addItem(new Product(2, &quot;Pepsi&quot;, 14_000), 1);&#10;        inventory.addItem(new Product(3, &quot;Water&quot;, 10_000), 5);&#10;&#10;        VendingMachine machine = new VendingMachine(inventory);&#10;&#10;        machine.displayProducts();&#10;&#10;        machine.selectProduct(2);&#10;        machine.setPayment(new CashPayment());&#10;        machine.processPayment();&#10;&#10;        machine.selectProduct(2);&#10;        machine.setPayment(new EWalletPayment(50_000));&#10;        machine.processPayment();&#10;&#10;        machine.selectProduct(1);&#10;        machine.setPayment(new StudentCardPayment(20_000));&#10;        machine.processPayment();&#10;&#10;        machine.displayProducts();&#10;    }&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+        <entry key="/Product (snapshot).java">
+          <value>
+            <PendingDiffInfo>
+              <option name="filePath" value="/Product (snapshot).java" />
+              <option name="originalContent" value="package com.kiemtra;&#10;&#10;class Product {&#10;    private int id;&#10;    private String name;&#10;    private double price;&#10;&#10;    public Product(int id, String name, double price) {&#10;        this.id = id;&#10;        this.name = name;&#10;        this.price = price;&#10;    }&#10;&#10;    public int getId() { return id; }&#10;    public String getName() { return name; }&#10;    public double getPrice() { return price; }&#10;}" />
+              <option name="updatedContent" value="package com.kiemtra;&#13;&#10;&#13;&#10;public class Product {&#13;&#10;    private final int id;&#13;&#10;    private final String name;&#13;&#10;    private final double price;&#13;&#10;&#13;&#10;    public Product(int id, String name, double price) {&#13;&#10;        this.id = id;&#13;&#10;        this.name = name;&#13;&#10;        this.price = price;&#13;&#10;    }&#13;&#10;&#13;&#10;    public int getId() {&#13;&#10;        return id;&#13;&#10;    }&#13;&#10;&#13;&#10;    public String getName() {&#13;&#10;        return name;&#13;&#10;    }&#13;&#10;&#13;&#10;    public double getPrice() {&#13;&#10;        return price;&#13;&#10;    }&#13;&#10;}" />
+            </PendingDiffInfo>
+          </value>
+        </entry>
+      </map>
+    </option>
+  </component>
+</project>
